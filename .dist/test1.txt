@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 hii how r u
+=======
+something created
+>>>>>>> gitbranch1
